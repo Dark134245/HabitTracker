@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+/* Theme Tokens (Tailwind v4 way) */
+@theme {
+  --color-bg: #0b1020;
+  --color-card: #111735;
+  --color-border: #2a315c;
+  --color-gold: #e6c46a;
+  --color-teal: #5de1d6;
+}
+
+/* Custom utilities */
+@layer utilities {
+  .grid-cols-31 {
+    grid-template-columns: repeat(31, minmax(0, 1fr));
+  }
+}
